@@ -1,6 +1,8 @@
 __pycache__/
 _toolchain/
 .cache/
+.pixi-cache/
+.tools/
 .prebuilt-native/
 .thumbs
 .ty/

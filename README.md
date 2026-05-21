@@ -90,6 +90,16 @@ uv run bricksim
 uv run bricksim demos/demo_assembly.py
 ```
 
+If the RTX viewport crashes on launch, run the assembly demo with the OpenUSD
+Hydra renderer:
+```bash
+./scripts/run_demo_pxr.sh
+```
+
+This path is useful when Isaac Sim starts but the RTX renderer exits during
+viewport creation on a local driver/runtime combination. It also registers the
+local extension folders explicitly, so use it from a source checkout.
+
 Other demos include:
 - `demos/demo_inhand.py` for in-hand manipulation experiments
 - `demos/demo_keyboard_teleop.py` for keyboard-driven interaction
